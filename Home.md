@@ -1,7 +1,7 @@
 Welcome to the OpenVino-Blindspot-Assistance wiki!
 
 1. [Introduction to Blindspot Assistance System](https://github.com/incluit/OpenVino-Blindspot-Assistance/wiki/Introduction-to-Blindspot-Assistance-System)
-2. Multichannel input manager
+2. [Multichannel input manager](https://github.com/incluit/OpenVino-Blindspot-Assistance/wiki/Multichannel-Input-Manager)
 3. In-vehicle Camera Configuration
 4. Detection Models Detailing
 5. Simulated Vehicle Data integration
