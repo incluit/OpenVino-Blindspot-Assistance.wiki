@@ -1,1 +1,5 @@
-asd
+- Load model and parameters of inference engine.
+- Load configuration of input video streams.
+- Start video sources and inference network.
+- In main loop, get output from network and display
+- Send data through MQTT message
